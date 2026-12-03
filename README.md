@@ -20,7 +20,7 @@
 
   <table>
   <p>
-    <img src="./images/dialoguebox.png" width="70%" />
+    <img src="./images/sakuuta.jpeg" width="70%" />
   </table>
 
   <br>
